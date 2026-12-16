@@ -96,11 +96,12 @@ Chernobyl (2019)
 Common Side Effects (2024)  
 Dark (2017 – 2020)  
 Dexter (2006 – 2013)  
+Fallout (2024 – 2025)  
 Grimm (2011 – 2017)  
 House M.D. (2004 – 2012)  
 Love, Death + Robots (2019 – 2022)  
 NCIS (2003 – 2005)  
-The Last of Us (2023)  
+The Last of Us (2023 – 2023)  
 Utopia (2013 – 2014)  
 
 Anime
