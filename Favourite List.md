@@ -322,6 +322,7 @@ Dimmu Borgir
 Disentomb  
 Dissection  
 Disturbed  
+DJ BL3ND  
 Dogstar  
 DragonForce  
 Dying Fetus  
