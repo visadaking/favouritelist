@@ -192,8 +192,8 @@ Metal Gear Solid 3: Snake Eater (2004)
 Metal Gear Solid V: The Phantom Pain (2015)  
 Metro Series (2006 – 2026)  
 Narcosis (2017)  
-Nightmare House 2 (2011)  
 Nightmare House (2005)  
+Nightmare House 2 (2011)  
 Nobody Wants to Die (2024)  
 Outlast 1 and Whistleblower (2013 – 2014)  
 Penumbra Series (2007 – 2008)  
@@ -261,6 +261,7 @@ The Technological Society by Jacques Ellul (1954)
 Music
 
 1914  
+3TEETH  
 Abiotic  
 Abominable Putridity  
 Ad Nauseam  
@@ -282,10 +283,9 @@ Babirusa
 Behemoth  
 Beneath the Massacre  
 Beyond Creation  
-Bishop of Hexen  
 Black Sabbath  
 Blood Incantation  
-Blut Aus Nord  
+Blut aus Nord  
 Bulldozer  
 Burzum  
 Cancer  
@@ -300,13 +300,14 @@ Children of Bodom
 Cryptopsy  
 Cypecore  
 Cytotoxin  
-Death Palace  
+death palace  
 Deathspell Omega  
 Decrepit Birth  
 Deeds of Flesh  
 Defeated Sanity  
 Demilich  
 Devour the Unborn  
+DieHumane  
 Dimmu Borgir  
 Disentomb  
 Dissection  
@@ -330,6 +331,7 @@ Gorguts
 Gorod  
 Guttural Slug  
 HEALTH  
+Helem  
 Hideous Divinity  
 Holocaust  
 I Hate People  
@@ -364,8 +366,9 @@ Necrophagist
 Nile  
 Nithing  
 Obscura  
-Oddko  
+ODDKO  
 Ophidian I  
+Orbit Culture  
 Organectomy  
 Origin  
 Orphaned Land  
@@ -376,10 +379,11 @@ Panzerfaust
 Perturbator  
 Portal  
 Powerwolf  
-PsychoFrame  
+PSYCHO-FRAME  
 Psychonaut 4  
 Psycroptic  
 Radiohead  
+Rammstein  
 Rings of Saturn  
 Rob Zombie  
 Sabaton  
@@ -400,6 +404,7 @@ Tears for Fears
 The Absolution Sequence  
 The Algorithm  
 The Axis of Perdition  
+The Bishop of Hexen  
 The Black Dahlia Murder  
 The Browning  
 The Eating Cave  
