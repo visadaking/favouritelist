@@ -209,6 +209,7 @@ Scorn (2022)
 SCP: Containment Breach (2012)  
 SCP: Secret Laboratory (2017)  
 SIGNALIS (2022)  
+Silent Hill 2 (2024)  
 Singularity (2010)  
 Slender: The Arrival (2013)  
 Solarix (2015)  
@@ -353,6 +354,7 @@ Marduk
 Mayhem  
 Meshuggah  
 Methwitch  
+Mgła  
 Mikko Tarmia  
 Molchat Doma  
 Monumental Torment  
