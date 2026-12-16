@@ -133,6 +133,7 @@ Jujutsu Kaisen
 Mob Psycho 100  
 Moriarty the Patriot  
 Neon Genesis Evangelion  
+Scott Pilgrim Takes Off  
 Serial Experiments Lain  
 Sword Art Online  
 Trinity Seven  
