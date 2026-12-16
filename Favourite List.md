@@ -305,6 +305,7 @@ Car Bomb
 Carpenter Brut  
 Casey Edwards  
 Cattle Decapitation  
+Celldweller  
 Chelsea Grin  
 Children of Bodom  
 Cryptopsy  
