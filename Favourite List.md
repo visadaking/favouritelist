@@ -345,6 +345,7 @@ HEALTH
 Helem  
 Hideous Divinity  
 Holocaust  
+Hoodie Allen  
 I Hate People  
 Igorrr  
 Imperial Cult  
@@ -358,6 +359,7 @@ Job for a Cowboy
 Kavinsky  
 Kordhell  
 Korpse  
+Logic  
 Make Them Die Slowly  
 Marco Beltrami  
 Marduk  
