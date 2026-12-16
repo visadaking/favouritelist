@@ -114,6 +114,7 @@ Black Lagoon
 Bleach  
 Charlotte  
 Cyberpunk: Edgerunners  
+DAN DA DAN  
 Darling in the FranXX  
 Dead Mount Death Play  
 Death Note  
@@ -137,6 +138,7 @@ Neon Genesis Evangelion
 Scott Pilgrim Takes Off  
 Serial Experiments Lain  
 Sword Art Online  
+The Rising of the Shield Hero  
 Trinity Seven  
 Tsubasa Chronicle  
 
@@ -177,6 +179,8 @@ Doom (2016)
 Doom 3 (2004)  
 E.Y.E: Divine Cybermancy (2011)  
 F.E.A.R. Series (2005 – 2011)  
+Fallout 4 (2015)  
+Fallout: New Vegas (2010)  
 Fear & Hunger (2018)  
 Grand Theft Auto IV (2008)  
 Half-Life (1998)  
