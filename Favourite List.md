@@ -317,6 +317,7 @@ Decrepit Birth
 Deeds of Flesh  
 Defeated Sanity  
 Demilich  
+Depeche Mode  
 Devour the Unborn  
 DieHumane  
 Dimmu Borgir  
@@ -368,6 +369,7 @@ Mayhem
 Meshuggah  
 Methwitch  
 Mgła  
+Mike Oldfield  
 Mikko Tarmia  
 Molchat Doma  
 Monumental Torment  
@@ -392,6 +394,7 @@ Panic! at the Disco
 Pantera  
 Panzerfaust  
 Perturbator  
+Peter Schilling  
 Portal  
 Powerwolf  
 PSYCHO-FRAME  
