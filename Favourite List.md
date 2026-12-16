@@ -264,6 +264,7 @@ Music
 Abiotic  
 Abominable Putridity  
 Ad Nauseam  
+Akercocke  
 Akira Yamaoka  
 Alien Autopsy  
 Alkaloid  
@@ -295,6 +296,7 @@ Carpenter Brut
 Casey Edwards  
 Cattle Decapitation  
 Chelsea Grin  
+Children of Bodom  
 Cryptopsy  
 Cypecore  
 Cytotoxin  
@@ -307,6 +309,7 @@ Demilich
 Devour the Unborn  
 Dimmu Borgir  
 Disentomb  
+Dissection  
 Disturbed  
 Dogstar  
 DragonForce  
@@ -382,12 +385,14 @@ Rob Zombie
 Sabaton  
 Satyricon  
 Savage  
+Severoth  
 Shadow of Intent  
 Shiro Sagisu  
 Signal the Firing Squad  
 Sodom  
 Sophicide  
 Spawn of Possession  
+Stormkeep  
 Suffocation  
 Suicide Silence  
 Team Grimoire  
