@@ -326,7 +326,7 @@ Dissection
 Disturbed  
 DJ BL3ND  
 Dogstar  
-DragonForce  
+Dragonforce  
 Dying Fetus  
 Electric Wizard  
 Extermination Dismemberment  
@@ -343,7 +343,7 @@ Gorgoroth
 Gorguts  
 Gorod  
 Guttural Slug  
-HEALTH  
+Health  
 Helem  
 Hideous Divinity  
 Holocaust  
@@ -383,7 +383,7 @@ Necrophagist
 Nile  
 Nithing  
 Obscura  
-ODDKO  
+Oddko  
 Ophidian I  
 Orbit Culture  
 Organectomy  
@@ -397,7 +397,7 @@ Perturbator
 Peter Schilling  
 Portal  
 Powerwolf  
-PSYCHO-FRAME  
+Psycho-Frame  
 Psychonaut 4  
 Psycroptic  
 Radiohead  
