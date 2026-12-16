@@ -404,6 +404,7 @@ Radiohead
 Rammstein  
 Rings of Saturn  
 Rob Zombie  
+S3RL  
 Sabaton  
 Satyricon  
 Savage  
