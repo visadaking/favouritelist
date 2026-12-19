@@ -109,7 +109,7 @@ Utopia (2013 – 2014)
 Anime
 
 A Certain Scientific Accelerator  
-Ao no Exorcist  
+Blue Exorcist
 Assassination Classroom  
 Black Clover  
 Black Lagoon  
@@ -127,18 +127,24 @@ Dr. Ramune: Mysterious Disease Specialist
 Dr. Stone  
 Dragon Ball  
 Ergo Proxy  
+Fate/Stay
+Fate/Strange
 Frieren  
 Fullmetal Alchemist  
-Fullmetal Panic  
 Ghost in the Shell  
 Hellsing Ultimate  
+Horror Collector  
 JoJo's Bizarre Adventure  
 Jujutsu Kaisen  
+Kaiju No. 8  
 Mob Psycho 100  
 Moriarty the Patriot  
 Neon Genesis Evangelion  
+Ninja Kamui  
+Sakamoto Days  
 Scott Pilgrim Takes Off  
 Serial Experiments Lain  
+Solo Leveling  
 Sword Art Online  
 The Rising of the Shield Hero  
 Trinity Seven  
