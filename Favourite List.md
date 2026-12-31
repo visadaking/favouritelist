@@ -423,7 +423,8 @@ Savage
 Severoth  
 Shadow of Intent  
 Shiro Sagisu  
-Signal the Firing Squad  
+Signal the Firing Squad
+Slugdge
 Sodom  
 Sophicide  
 Spawn of Possession  
