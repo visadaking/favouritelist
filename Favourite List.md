@@ -428,6 +428,7 @@ Sodom
 Sophicide  
 Spawn of Possession  
 Stormkeep  
+Strapping Young Lad  
 Suffocation  
 Suicide Silence  
 Team Grimoire  
