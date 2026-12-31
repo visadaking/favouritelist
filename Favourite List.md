@@ -291,6 +291,7 @@ Akira Yamaoka
 Alien Autopsy  
 Alkaloid  
 All Shall Perish  
+Alter Bridge  
 Amaranthe  
 Anaal Nathrakh  
 Analepsy  
