@@ -255,6 +255,7 @@ Tomb Raider: Legend Trilogy (2006 – 2008)
 Tomb Raider: Survivor Trilogy (2013 – 2018)  
 Trench Face (2024)  
 Visage (2020)  
+XCOM: Enemy Unknown (2012)  
 
 Authors
 
